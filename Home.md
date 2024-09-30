@@ -2,8 +2,6 @@
 
 ***
 
-***
-
 # README
 
 *En este proyecto se crea un sitio de para subastar productos.*
@@ -13,6 +11,14 @@
 ### :point_right: Tarea 1
 
 a. En el modelado se definen 8 tablas:  Subasta, Producto, Categoria, Oferta, subastado, Imagen, Comentarios, Watchlist. Ya existia la tabla User. Total: 9 Tablas.
+
+***
+
+[![Modelo de Datos](https://github.com/irenediaz1974/web50/blob/main/projects/2020/x/commerce/auctions.png)](#cómo-generé-esta-imagen)
+
+Ver: [Cómo generé esta imagen](#cómo-generé-esta-imagen)
+
+
  En el caso de la tabla subastado hay que preveer que el mismo producto puede estar en varias subastas, por lo que la llave primaria de esta tabla seria una combinacion de dos llaves primarias de Producto y Subasta.
  Para implementarlo usé la clase Meta:
 
@@ -142,3 +148,6 @@ b- Crear la vista de añadir producto
 Para configurar MEDIA_URL en tu archivo settings.py.
 MEDIA_ROOT = os.path.join(BASE_DIR, '/media')
 MEDIA_URL = '/media/'
+
+## Cómo generé esta imagen
+dddddd
