@@ -150,4 +150,32 @@ MEDIA_ROOT = os.path.join(BASE_DIR, '/media')
 MEDIA_URL = '/media/'
 
 ## Cómo generé esta imagen
-dddddd
+
+**IMPORTANTE Para ver el modelo ER de las BD de Sqlite3**
+
+https://django-extensions.readthedocs.io/en/latest/graph_models.html
+
+> 1. Instalar en S.O Graphviz software 
+* pip install django-extensions
+* pip install django-extensions
+* pip install pyparsing pydot
+
+2.- Agregar en settings.py
+
+INSTALLED_APPS = [
+    # some app
+    'django_extensions',
+]
+
+
+GRAPH_MODELS = {
+    'app_labels': ["auctions"],
+    'include_models': ["Subasta", "Producto", "Categoria", "Oferta", "Subastado", "Imagen", "Comentarios", "Watchlist"],
+    'group_models': True,
+}
+
+3.- Ejecutar
+
+```python
+python manage.py graph_models auctions -a --color-code-deletions --arrow-shape normal  -o auctions.png
+```
