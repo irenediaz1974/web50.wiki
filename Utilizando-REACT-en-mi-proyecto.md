@@ -37,27 +37,23 @@ module.exports = {
 
 3. Crea un archivo de configuración de Babel (.babelrc):
 
-```
-{
+```{
     "presets": ["@babel/preset-env", "@babel/preset-react"]
-}
-```
+}```
 4. Estructura de archivos:
 
-```
-/project-root
+```/project-root
   /src
     index.js
   /dist
     index.html
   package.json
   webpack.config.js
-  .babelrc
-```
+  .babelrc```
+
 5. Contenido de index.html en la carpeta dist:
 
-```
-<!DOCTYPE html>
+``` <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -68,8 +64,7 @@ module.exports = {
     <div id="root"></div>
     <script src="bundle.js"></script>
 </body>
-</html>
-```
+</html> ```
 
 6. Scripts en package.json:
 
