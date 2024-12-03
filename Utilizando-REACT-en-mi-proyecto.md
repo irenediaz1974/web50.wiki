@@ -33,7 +33,8 @@ module.exports = {
         compress: true,
         port: 9000
     }
-};```
+};
+```
 
 3. Crea un archivo de configuración de Babel (.babelrc):
 
